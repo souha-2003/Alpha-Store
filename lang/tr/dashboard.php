@@ -1,0 +1,27 @@
+<?php
+return [
+    'dashboard' => 'Panel',
+    'go_to_website' => 'Web sitesine git',
+    'current_password_invalid' => 'Mevcut şifre yanlış',
+    'current_password_required' => 'Mevcut şifre gerekli',
+    'password_mismatch' => 'Şifreler uyuşmuyor',
+    'password_required' => 'Şifre gerekli',
+    'password_confirmation_required' => 'Şifre onayı gerekli',
+    'password_confirmation_mismatch' => 'Şifre onayı uyuşmuyor',
+    'current_password' => 'Mevcut şifre',
+    'password' => 'Şifre',
+    'password_confirmation' => 'Şifre onayı',
+    'profile_updated' => 'Profil başarıyla güncellendi',
+    'profile_updated_error' => 'Profil güncellenirken hata oluştu',
+    'profile_updated_success' => 'Profil başarıyla güncellendi',
+    'profile_updated_error' => 'Profil güncellenirken hata oluştu',
+    'name' => 'Ad',
+    'email' => 'E-posta',
+    'edit_profile' => 'Profili Düzenle',
+    'update' => 'Güncelle',
+    'back' => 'Geri',
+    'change_password' => 'Şifre değiştir',
+    'new_password' => 'Yeni şifre',
+    'confirm_password' => 'Şifre onayı',
+    
+];

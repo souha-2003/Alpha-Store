@@ -1,0 +1,13 @@
+{
+    "package": "melbedran/role-permession",
+    "name": "Melbedran-Role-permession",
+    "installed_at": "2026-08-17T07:36:42+00:00",
+    "published": {
+        "config": "C:\\Users\\USER\\Desktop\\www\\store\\config\\role-permession.php",
+        "routes": "C:\\Users\\USER\\Desktop\\www\\store\\routes/role-permession.php",
+        "controllers": "C:\\Users\\USER\\Desktop\\www\\store\\app\\Http/Controllers/RolePermession",
+        "js": "C:\\Users\\USER\\Desktop\\www\\store\\resources\\js/vendor/melbedran-role-permession",
+        "views": "C:\\Users\\USER\\Desktop\\www\\store\\resources\\views/vendor/role-permession",
+        "migrations_tag": "role-permession-migrations"
+    }
+}

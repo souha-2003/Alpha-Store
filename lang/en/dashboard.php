@@ -1,0 +1,27 @@
+<?php
+return [
+    'dashboard' => 'Dashboard',
+    'go_to_website' => 'Go to website',
+    'current_password_invalid' => 'Current password is incorrect',
+    'current_password_required' => 'Current password is required',
+    'password_mismatch' => 'Passwords do not match',
+    'password_required' => 'Password is required',
+    'password_confirmation_required' => 'Password confirmation is required',
+    'password_confirmation_mismatch' => 'Password confirmation does not match',
+    'current_password' => 'Current password',
+    'password' => 'Password',
+    'password_confirmation' => 'Password confirmation',
+    'profile_updated' => 'Profile updated successfully',
+    'profile_updated_error' => 'Error updating profile',
+    'profile_updated_success' => 'Profile updated successfully',
+    'profile_updated_error' => 'Error updating profile',
+    'name' => 'Name',
+    'email' => 'Email',
+    'edit_profile' => 'Edit profile',
+    'update' => 'Update',
+    'back' => 'Back',
+    'change_password' => 'Change password',
+    'new_password' => 'New password',
+    'confirm_password' => 'Confirm password',
+    
+];
